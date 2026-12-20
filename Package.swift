@@ -16,7 +16,7 @@ import PackageDescription
 // a stub; its object code comes from CrabEmuEngine.
 let environment = ProcessInfo.processInfo.environment
 let engineOnly = environment["PV_CRABEMU_BUILD_ENGINE"] == "1"
-let engineRelease: (tag: String, checksum: String)? = ("engine-1.0.0", "f472e6e248a5cc06eaccd7a13aa6761473d7f345bd474016063253fac4791c47")
+let engineRelease: (tag: String, checksum: String)? = ("engine-1.0.1", "2e99d71575c8ab90a542882e66302a6315893f56207ade72b07a8c5827ef0688")
 let engineMode = environment["PV_CRABEMU_USE_BINARY"] ?? (engineRelease == nil ? "0" : "release")
 
 let binaryEngine: Target?
