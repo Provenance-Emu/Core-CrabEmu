@@ -75,7 +75,7 @@ jobs:
           {
             xcodebuild -version
             xcrun clang --version
-            for sdk in iphoneos iphonesimulator appletvos appletvsimulator; do
+            for sdk in iphoneos iphonesimulator appletvos appletvsimulator macosx xros xrsimulator; do
               printf '%s ' "$sdk"; xcrun --sdk "$sdk" --show-sdk-version
             done
           } >> "$GITHUB_STEP_SUMMARY"
@@ -125,6 +125,9 @@ jobs:
             echo '| --- | --- | --- | --- |'
             echo '| iOS | 17.0+ | arm64 | arm64 |'
             echo '| tvOS | 17.0+ | arm64 | arm64 |'
+            echo '| Mac Catalyst | 17.0+ | arm64 | — |'
+            echo '| macOS | 11.0+ | arm64 | — |'
+            echo '| visionOS | 1.0+ | arm64 | arm64 |'
           } > release.md
           # A tag pushed by hand must exist; a merge's tag is made with the release.
           [[ "$GITHUB_REF_TYPE" == tag ]] && target=(--verify-tag) || target=(--target "$GITHUB_SHA")
