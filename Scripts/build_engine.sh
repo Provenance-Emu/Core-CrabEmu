@@ -18,7 +18,7 @@ for platform in iphoneos iphonesimulator appletvos appletvsimulator macosx macca
         iphonesimulator) triple=arm64-apple-ios17.0-simulator ;;
         appletvos) triple=arm64-apple-tvos17.0 ;;
         appletvsimulator) triple=arm64-apple-tvos17.0-simulator ;;
-        macosx) triple=arm64-apple-macosx14.0 ;;
+        macosx) triple=arm64-apple-macosx11.0 ;;
         maccatalyst) triple=arm64-apple-ios17.0-macabi; sdk_name=macosx ;;
         xros) triple=arm64-apple-xros1.0 ;;
         xrsimulator) triple=arm64-apple-xros1.0-simulator ;;
