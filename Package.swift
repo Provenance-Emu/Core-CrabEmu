@@ -153,16 +153,9 @@ let engineTarget = Target.target(
             targets: ["PVCrabEmu"]),
     ],
     dependencies: [
-        .package(path: "../../PVAudio"),
-        .package(path: "../../PVCoreBridge"),
-        .package(path: "../../PVCoreObjCBridge"),
-        .package(path: "../../PVEmulatorCore"),
+        .package(url: "https://github.com/Provenance-Emu/PVCoreSDK.git", revision: "c8827ef51ee4b3df2b13f8457a27ebc148b11dc3"),
         .package(url: "https://github.com/Provenance-Emu/PVLogging.git", .upToNextMinor(from: "1.0.1")),
-        .package(path: "../../PVObjCUtils"),
         .package(url: "https://github.com/Provenance-Emu/PVPlists.git", exact: "1.0.0"),
-        .package(path: "../../PVSupport"),
-        .package(path: "../../PVSettings"),
-        .package(name: "PVPrimitives", path: "../../PVPrimitives"),
         .package(url: "https://github.com/Provenance-Emu/SwiftGenPlugin.git", from: "1.1.3"),
         
         //        .package(path: "../../External/minizip")
@@ -174,15 +167,15 @@ let engineTarget = Target.target(
         .target(
             name: "PVCrabEmu",
             dependencies: [
-                "PVEmulatorCore",
-                "PVCoreBridge",
+                .product(name: "PVEmulatorCore", package: "PVCoreSDK"),
+                .product(name: "PVCoreBridge", package: "PVCoreSDK"),
                 "PVLogging",
-                "PVAudio",
-                "PVSupport",
-                "PVPrimitives",
+                .product(name: "PVAudio", package: "PVCoreSDK"),
+                .product(name: "PVSupport", package: "PVCoreSDK"),
+                .product(name: "PVPrimitives", package: "PVCoreSDK"),
                 "libcrabemu",
                 "PVPlists",
-                "PVSettings",
+                .product(name: "PVSettings", package: "PVCoreSDK"),
                 "PVCrabEmuBridge"
             ],
             resources: [
@@ -204,13 +197,13 @@ let engineTarget = Target.target(
         .target(
             name: "PVCrabEmuBridge",
             dependencies: [
-                "PVEmulatorCore",
-                "PVCoreBridge",
-                "PVSupport",
+                .product(name: "PVEmulatorCore", package: "PVCoreSDK"),
+                .product(name: "PVCoreBridge", package: "PVCoreSDK"),
+                .product(name: "PVSupport", package: "PVCoreSDK"),
                 "PVPlists",
-                "PVCoreObjCBridge",
-                "PVObjCUtils",
-                "PVSettings",
+                .product(name: "PVCoreObjCBridge", package: "PVCoreSDK"),
+                .product(name: "PVObjCUtils", package: "PVCoreSDK"),
+                .product(name: "PVSettings", package: "PVCoreSDK"),
                 "libcrabemu",
             ],
             cSettings: [
