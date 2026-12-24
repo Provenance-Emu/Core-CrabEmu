@@ -1,5 +1,5 @@
 {
-  "originHash" : "23f19f38d2e7c8bcb892898fbee2898585605edd3578df288e2893250451a07a",
+  "originHash" : "a84192fbb1be2ddddb2d7442f7df71b08d92ebc45d616d1ca3f83d37227f8c00",
   "pins" : [
     {
       "identity" : "defaults",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Provenance-Emu/GamepadKit.git",
       "state" : {
-        "revision" : "c69213d802e7582f44ce077f16baee23f4fd155f",
-        "version" : "0.4.0"
+        "revision" : "eac85db421185b14dec955fb0c8b35723306358e",
+        "version" : "0.4.2"
       }
     },
     {
@@ -38,12 +38,21 @@
       }
     },
     {
+      "identity" : "pvplists",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Provenance-Emu/PVPlists.git",
+      "state" : {
+        "revision" : "c61b13c1dcffda4e6c89d9803307e6eb9ff72d3b",
+        "version" : "1.0.0"
+      }
+    },
+    {
       "identity" : "pvsystems",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Provenance-Emu/PVSystems.git",
       "state" : {
-        "revision" : "e27d6fc23686d2d7524f3873cb863fee74229fea",
-        "version" : "1.0.4"
+        "revision" : "e3b941208e044ecd5dfb01d70c4ec5f36205733e",
+        "version" : "1.0.5"
       }
     },
     {
