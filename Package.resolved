@@ -1,5 +1,5 @@
 {
-  "originHash" : "a84192fbb1be2ddddb2d7442f7df71b08d92ebc45d616d1ca3f83d37227f8c00",
+  "originHash" : "02bc6f4dd762ca6dea4e386b940159847f6d305600be91769069a086ed2be9c5",
   "pins" : [
     {
       "identity" : "defaults",
@@ -17,6 +17,23 @@
       "state" : {
         "revision" : "eac85db421185b14dec955fb0c8b35723306358e",
         "version" : "0.4.2"
+      }
+    },
+    {
+      "identity" : "pvcoresdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Provenance-Emu/PVCoreSDK.git",
+      "state" : {
+        "revision" : "7eca88cccf338d531293e2c6fa8662e9ac95f3c0"
+      }
+    },
+    {
+      "identity" : "pvdependencies",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Provenance-Emu/PVDependencies.git",
+      "state" : {
+        "revision" : "b464b29a27b392fc04d270cf841b30f5538e8b30",
+        "version" : "1.0.2"
       }
     },
     {
@@ -47,12 +64,39 @@
       }
     },
     {
+      "identity" : "pvrcheevoscore",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Provenance-Emu/PVRcheevosCore.git",
+      "state" : {
+        "revision" : "f2940be79e607a1f83aad4026f1f98fdb53aa7e0",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "pvslangruntime",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Provenance-Emu/PVSlangRuntime.git",
+      "state" : {
+        "revision" : "6887b108e27c55476e2966e0c5b1403075e004c9",
+        "version" : "1.1.0"
+      }
+    },
+    {
       "identity" : "pvsystems",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Provenance-Emu/PVSystems.git",
       "state" : {
         "revision" : "e3b941208e044ecd5dfb01d70c4ec5f36205733e",
         "version" : "1.0.5"
+      }
+    },
+    {
+      "identity" : "skinkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Provenance-Emu/SkinKit",
+      "state" : {
+        "revision" : "6df4b0c57768e958e9b823ae418af41a97669e05",
+        "version" : "0.17.6"
       }
     },
     {
