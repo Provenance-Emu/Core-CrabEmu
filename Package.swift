@@ -134,7 +134,7 @@ let engineTarget = Target.target(
         .iOS(.v17),
         .tvOS(.v17),
         .watchOS(.v9),
-        .macOS(.v11),
+        .macOS(.v14),
         .macCatalyst(.v17),
         .visionOS(.v1)
     ],
@@ -243,7 +243,7 @@ let engineTarget = Target.target(
 
 @MainActor func enginePackage() -> Package { Package(
     name: "CrabEmuEngine",
-    platforms: [.iOS(.v17), .tvOS(.v17), .macCatalyst(.v17), .macOS(.v11), .visionOS(.v1)],
+    platforms: [.iOS(.v17), .tvOS(.v17), .macCatalyst(.v17), .macOS(.v14), .visionOS(.v1)],
     products: [.library(name: "CrabEmuEngine", type: .static, targets: [engineTarget.name])],
     targets: [engineTarget],
     cLanguageStandard: .gnu11
