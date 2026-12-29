@@ -6,7 +6,7 @@ plist:
   inputs: Core.plist
   outputs:
     output: CorePlist-Generated.swift
-    templatePath: ../../Stencils/Plists/core-inline-swift6.stencil
+    templatePath: .swiftgen/core-inline-swift6.stencil
     params:
         publicAccess: true
         enumName: CorePlist
